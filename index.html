@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khalid Abdiraxman's learning portfolio in web development and AI.">
+  <title>Khalid Abdiraxman | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Home">KA<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <button id="themeButton" type="button" aria-pressed="false">Light mode</button>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="name">
+        <p class="eyebrow"><span class="dot"></span> Learning by building</p>
+        <h1 id="name">Khalid<br>Abdiraxman<span>.</span></h1>
+        <p class="intro">Aspiring software developer exploring JavaScript, AI-assisted development and digital entrepreneurship.</p>
+        <a class="primary-link" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+        <a class="secondary-link" href="https://github.com/khalidabdiraxman">GitHub profile</a>
+      </section>
+
+      <section id="about" class="section">
+        <h2>About me</h2>
+        <p>Based in Gothenburg, Sweden. My background in education has taught me to take responsibility, solve problems and adapt to new challenges. I am now developing practical skills in web development through hands-on projects.</p>
+        <ul class="skills" aria-label="Currently learning">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git &amp; GitHub</li>
+        </ul>
+      </section>
+
+      <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects">
+          <article class="project">
+            <p class="project-type">Web development</p>
+            <h3>Developer Portfolio</h3>
+            <p>A responsive personal website with a JavaScript theme switcher that remembers the selected theme.</p>
+            <p class="tech">HTML · CSS · JavaScript</p>
+            <a href="https://github.com/khalidabdiraxman/developer-portfolio">View source code ↗</a>
+          </article>
+          <article class="project">
+            <p class="project-type">Product exploration</p>
+            <h3>Profitly</h3>
+            <p>An ongoing digital product experiment using AI-assisted development.</p>
+            <p class="tech">Lovable · AI-assisted development</p>
+            <span class="status">In progress</span>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer><span>Khalid Abdiraxman</span><span>Built as an AI-assisted learning project.</span></footer>
+  </div>
+</body>
+</html>
