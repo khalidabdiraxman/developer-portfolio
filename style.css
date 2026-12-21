@@ -90,3 +90,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
   .secondary-link { display: inline-block; margin-top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Keep section titles comfortably spaced after navigation. */
+section[id] { scroll-margin-top: 24px; }
