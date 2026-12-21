@@ -1,8 +1,9 @@
 // Select the button and restore the visitor's theme preference.
 const button = document.getElementById("themeButton");
+const themeStorageKey = "portfolio-theme";
 let lightMode = false;
 try {
-  lightMode = localStorage.getItem("portfolio-theme") === "light";
+  lightMode = localStorage.getItem(themeStorageKey) === "light";
 } catch {
   // The theme switch still works if browser storage is unavailable.
 }
@@ -21,7 +22,7 @@ button.addEventListener("click", function () {
   lightMode = !lightMode;
   applyTheme();
   try {
-    localStorage.setItem("portfolio-theme", lightMode ? "light" : "dark");
+    localStorage.setItem(themeStorageKey, lightMode ? "light" : "dark");
   } catch {
     // No storage access: keep the current theme for this visit.
   }
